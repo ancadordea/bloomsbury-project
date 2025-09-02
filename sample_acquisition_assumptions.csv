@@ -1,0 +1,31 @@
+title_id,title_name,imprint,division,format,pub_month,rrp,discount_pct,unit_cogs,royalty_rate,advance,mkt_cost,overhead_alloc,forecast_units_low,forecast_units_base,forecast_units_high
+T1000,Sample Title 1,Bloomsbury Circus,Adult Trade,Hardback,2025-11,22.28,0.608,2.09,0.087,55700,19000,5600,26830,37241,61773
+T1001,Sample Title 2,Bloomsbury Education,Education,Paperback,2025-08,14.35,0.567,3.4,0.104,4400,20700,1500,9747,17383,20370
+T1002,Sample Title 3,Bloomsbury Education,Education,Hardback,2025-02,12.47,0.541,3.93,0.115,34600,4000,5100,15970,22543,26381
+T1003,Sample Title 4,Bloomsbury Children's,Children's Trade,eBook,2025-02,19.96,0.411,0.17,0.219,39100,3100,6800,15091,19904,22941
+T1004,Sample Title 5,Bloomsbury Children's,Children's Trade,Paperback,2025-06,9.65,0.635,1.39,0.092,9000,15500,2100,5596,10371,15501
+T1005,Sample Title 6,Special Interest,Adult Trade,Paperback,2025-08,10.79,0.568,2.32,0.111,11000,4900,10200,23785,34758,46963
+T1006,Sample Title 7,Bloomsbury Circus,Adult Trade,Paperback,2025-01,7.13,0.53,2.33,0.119,26900,20900,1600,6828,12919,20212
+T1007,Sample Title 8,Bloomsbury Education,Education,Audio,2025-09,21.94,0.546,0.95,0.1,58100,8800,11200,11410,15898,23890
+T1008,Sample Title 9,Raven Books,Adult Trade,eBook,2025-07,19.62,0.333,0.14,0.256,37000,4900,2100,20986,39948,51939
+T1009,Sample Title 10,Bloomsbury Circus,Adult Trade,Paperback,2025-01,20.39,0.527,2.29,0.081,56200,23100,10300,37101,47519,77884
+T1010,Sample Title 11,Bloomsbury Children's,Children's Trade,Hardback,2025-02,21.82,0.628,3.07,0.089,48800,5400,10900,18420,34035,53010
+T1011,Sample Title 12,Special Interest,Adult Trade,Paperback,2025-06,15.71,0.614,1.96,0.085,29600,8200,11800,36186,45942,57993
+T1012,Sample Title 13,Bloomsbury Education,Education,Hardback,2025-09,17.8,0.608,4.08,0.107,47700,5100,9800,31778,42928,56601
+T1013,Sample Title 14,Bloomsbury Education,Education,Hardback,2025-10,9.65,0.565,3.76,0.085,4000,4200,9600,16833,24824,31989
+T1014,Sample Title 15,Bloomsbury Education,Education,Paperback,2025-06,9.17,0.594,1.25,0.1,9200,2000,8100,28553,38859,46419
+T1015,Sample Title 16,Bloomsbury Education,Education,Paperback,2025-04,19.69,0.588,3.1,0.108,50300,2800,9600,12868,17425,20712
+T1016,Sample Title 17,Bloomsbury Children's,Children's Trade,Audio,2025-12,15.94,0.597,0.92,0.103,48400,5600,2500,18681,23834,39604
+T1017,Sample Title 18,Bloomsbury Circus,Adult Trade,Hardback,2025-06,17.73,0.513,2.56,0.088,16300,2800,6900,15821,27468,37431
+T1018,Sample Title 19,Special Interest,Adult Trade,Paperback,2025-04,21.52,0.562,2.47,0.112,33300,15400,6700,32553,48083,63950
+T1019,Sample Title 20,Bloomsbury Children's,Children's Trade,Paperback,2025-06,19.05,0.506,1.45,0.109,37500,17500,10400,22543,42655,65595
+T1020,Sample Title 21,Bloomsbury Children's,Children's Trade,Hardback,2025-01,17.51,0.574,4.69,0.11,52500,10800,6100,17277,25228,36121
+T1021,Sample Title 22,Raven Books,Adult Trade,Hardback,2025-04,17.61,0.549,3.12,0.085,37400,9000,5200,18278,33150,55084
+T1022,Sample Title 23,Bloomsbury Circus,Adult Trade,Paperback,2025-07,12.77,0.522,2.72,0.085,26500,13400,8000,7574,11314,17742
+T1023,Sample Title 24,Special Interest,Adult Trade,Hardback,2025-12,7.58,0.516,4.91,0.117,24300,22100,3900,27213,40513,56216
+T1024,Sample Title 25,Bloomsbury Education,Education,Paperback,2025-09,15.29,0.588,2.97,0.096,27300,21500,2500,18120,28322,37549
+T1025,Sample Title 26,Bloomsbury Education,Education,Paperback,2025-10,11.07,0.526,1.45,0.092,40200,2500,6300,17954,27337,46253
+T1026,Sample Title 27,Bloomsbury Children's,Children's Trade,eBook,2025-07,14.75,0.44,0.19,0.214,52400,5800,5600,28192,38664,59181
+T1027,Sample Title 28,Special Interest,Adult Trade,Paperback,2025-02,23.2,0.587,1.73,0.107,28900,7100,3600,23817,32196,53790
+T1028,Sample Title 29,Bloomsbury Children's,Children's Trade,Hardback,2025-05,11.43,0.552,2.15,0.118,17100,7400,5000,3247,5014,5871
+T1029,Sample Title 30,Bloomsbury Children's,Children's Trade,eBook,2025-12,8.1,0.456,0.13,0.209,16500,14900,5000,10521,15475,24919
